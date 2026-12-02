@@ -225,3 +225,8 @@ alternate `runAsync` and `pump` until the cutout appears. See this package's
 ## License
 
 MIT
+
+
+## Author
+
+Created with ❤️ by [Seymur Qasimov](https://github.com/seymur-qasimov26)

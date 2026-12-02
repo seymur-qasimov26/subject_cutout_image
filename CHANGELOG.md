@@ -1,3 +1,7 @@
+## 0.1.1
+
+- README: author section.
+
 ## 0.1.0
 
 * Initial release.

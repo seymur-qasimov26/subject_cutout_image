@@ -1,6 +1,6 @@
 name: subject_cutout_image
 description: On-device background removal for network images in Flutter (iOS 17+ Vision, Android ML Kit) with caching, a bounded queue and a fallback-safe widget.
-version: 0.1.0
+version: 0.1.1
 homepage: https://github.com/seymur-qasimov26/subject_cutout_image
 repository: https://github.com/seymur-qasimov26/subject_cutout_image
 issue_tracker: https://github.com/seymur-qasimov26/subject_cutout_image/issues
